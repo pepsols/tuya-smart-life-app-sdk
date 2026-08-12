@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Camera-permissie (optioneel: alleen als je live preview wil; snapshot van deurbel vereist dit niet) -->
+    <!-- <uses-permission android:name="android.permission.CAMERA" /> -->
+
+    <!-- Opslag-permissie (optioneel: alleen als je snapshots lokaal wil opslaan) -->
+    <!-- <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" /> -->
+
+    <!-- Onderdeel van een bibliotheekmodule; geen Activity's gedefinieerd hier -->
+
+</manifest>

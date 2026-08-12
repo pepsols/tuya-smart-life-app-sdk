@@ -22,6 +22,11 @@ This sample demonstrates the use of Tuya Android Smart Life SDK **Kotlin** versi
 This sample demonstrates the use of Tuya Android Smart Life SDK **Java** version to build an IoT App from scratch. Similar to the Kotlin version above.
 
 
+## Documentation
+
+- [Deurbel-integratie (doorbell/IPC) onderzoek](docs/deurbel-integratie.md) — how to read status/DPs, receive ring events, fetch snapshots/video, and control a (video) doorbell device with the Kotlin sample SDK, plus options for building a standalone app around it.
+- [Architectuur gezichtsherkenning](docs/eigen-app-gezichtsherkenning.md) — building your own doorbell app with on-device face recognition: Google Photos Picker for reference photos, MediaPipe + FaceNet for identification, privacy considerations, and a five-phase build plan.
+
 ## Technical support
 
 You can get technical support from Tuya in the following services:
